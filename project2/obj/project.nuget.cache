@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "kFki5eB5xE0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sasag\\RiderProjects\\project2\\project2\\project2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sasag\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512",
+    "C:\\Users\\sasag\\.nuget\\packages\\system.io.pipelines\\10.0.6\\system.io.pipelines.10.0.6.nupkg.sha512",
+    "C:\\Users\\sasag\\.nuget\\packages\\system.text.encodings.web\\10.0.6\\system.text.encodings.web.10.0.6.nupkg.sha512",
+    "C:\\Users\\sasag\\.nuget\\packages\\system.text.json\\10.0.6\\system.text.json.10.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
